@@ -44,6 +44,7 @@ Toolchain: Python 3, pandas, NumPy, Matplotlib, Seaborn and scikit-learn (Linear
 ## Limitation
 
 The polynomial model scores lower on the held-out set than in-sample, which indicates some remaining overfitting. Location, grade and living area dominate, but the data cover only King County sales from May 2014 to May 2015, so the model is not a general valuation tool for other regions or time periods. Missing bedroom and bathroom values were mean-imputed, which can attenuate their true effect.
+Following peer feedback, the in-sample versus test R² gap is now explained as remaining overfitting, and all figures include labelled axes and units.
 
 ## Instructions for Running the Analysis
 
